@@ -5,7 +5,7 @@ Automation and Mechatronics Engineering student at Chalmers University of Techno
 ## What I'm working with
 
 - **Modelling and simulation:** MATLAB, Simulink, Ansys
-- **Programming:** C++ (Arduino, embedded), Python
+- **Programming:** C++ (Arduino, embedded), Python, assembly for ARM-based microcontrollers
 - **Control and systems:** automatic control, signals and systems, systems engineering
 - **Production and automation:** intelligent automation, simulation and optimisation of production systems
 
